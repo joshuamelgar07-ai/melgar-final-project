@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +7,10 @@
   <meta name="description" content="Portfolio of Joshua Melgar, 2nd year BSIT student from Roxas City, Capiz." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
@@ -36,7 +39,7 @@
           <p class="eyebrow">Welcome to my portfolio</p>
           <h1>Hello, I'm <span class="accent">Joshua Melgar</span></h1>
           <p class="hero-role">BSIT Student · 2nd Year</p>
-          <p class="hero-from">From Roxas City, Capiz</p>
+          <p class="hero-from">From Dumalag, Capiz</p>
           <p class="hero-desc">
             I'm learning to build practical websites and tools that help local
             businesses work smarter, from check-in systems to point-of-sale apps.
@@ -52,7 +55,7 @@
 
     <section class="section" id="about">
       <div class="container">
-        <h2 class="section-title">About Me</h2>
+        <h2 class="section-title">My Current Focus.</h2>
         <div class="card text-card">
           <p>
             Hi, I'm Joshua Melgar, a 2nd year Bachelor of Science in Information
@@ -75,11 +78,10 @@
         <p class="section-sub">Get to know me through a short introduction.</p>
 
         <div class="card video-card">
-  <video controls preload="metadata" style="width: 100%; border-radius: 12px;">
-    <source src="videos/a096372b-e844-40ce-a6ab-ba012001bd85.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</div>
+          <video controls preload="metadata" style="width: 100%; border-radius: 12px;">
+            <source src="videos/a096372b-e844-40ce-a6ab-ba012001bd85.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
         </div>
       </div>
     </section>
@@ -87,31 +89,58 @@
     <section class="section" id="skills">
       <div class="container">
         <h2 class="section-title">Skills &amp; Tools</h2>
+
         <div class="card-grid skills-grid">
+
           <article class="card skill-card">
+            <div class="skill-icon">
+              <i class="devicon-html5-plain colored"></i>
+            </div>
             <h3>HTML</h3>
             <p>Structuring clear, accessible web pages.</p>
           </article>
+
           <article class="card skill-card">
+            <div class="skill-icon">
+              <i class="devicon-css3-plain colored"></i>
+            </div>
             <h3>CSS</h3>
             <p>Styling responsive layouts that work on any screen.</p>
           </article>
+
           <article class="card skill-card">
+            <div class="skill-icon">
+              <i class="devicon-javascript-plain colored"></i>
+            </div>
             <h3>JavaScript</h3>
             <p>Adding logic and interactivity to web apps.</p>
           </article>
+
           <article class="card skill-card">
+            <div class="skill-icon">
+              <i class="devicon-mysql-original colored"></i>
+            </div>
             <h3>Databases</h3>
             <p>Storing and organizing data for real business use.</p>
           </article>
+
           <article class="card skill-card">
+            <div class="skill-icon">
+              <i class="devicon-sqlite-plain colored"></i>
+            </div>
             <h3>Offline-First Apps</h3>
             <p>Building tools that keep working without internet.</p>
           </article>
+
           <article class="card skill-card">
+            <div class="skill-icon">
+              <i class="devicon-vscode-plain colored"></i>
+              <i class="devicon-git-plain colored"></i>
+            </div>
             <h3>VS Code &amp; Git</h3>
             <p>Writing, testing, and tracking code efficiently.</p>
           </article>
+
         </div>
       </div>
     </section>
@@ -123,13 +152,12 @@
 
           <article class="card project-card">
             <figure class="photo project-img">
-              <img src="assets/gym-checkin.jpg" alt="Gym Check-In Web App screenshot" />
+              <img src="images/l.jpg" alt="Gym Check-In Web App screenshot" />
             </figure>
             <div class="card-body">
-              <h3>Gym Check-In Web App</h3>
+              <h3>My Gallarey</h3>
               <p>
-                A web app that lets gym members check in quickly and helps staff
-                keep track of attendance without paper logbooks.
+                A "Journal" or "Gallery" section shows the personal side of you, like what you watch and play, so your site feels like you and scores better on Personalization.
               </p>
               <p class="tags">HTML · CSS · JavaScript</p>
               <a class="card-link" href="#" target="_blank" rel="noopener">View project →</a>
@@ -138,13 +166,12 @@
 
           <article class="card project-card">
             <figure class="photo project-img">
-              <img src="assets/cafe-pos.jpg" alt="Offline Cafe POS screenshot" />
+              <img src="images/p.jpg" alt="Offline Cafe POS screenshot" />
             </figure>
             <div class="card-body">
-              <h3>Offline Café POS</h3>
+              <h3>Web Designer</h3>
               <p>
-                A point-of-sale system for a café that keeps taking orders and
-                recording sales even when the internet goes down.
+                A web designer plans how a website looks and feels, from the layout and colors to the fonts and images, so visitors can find what they need easily.
               </p>
               <p class="tags">HTML · CSS · JavaScript</p>
               <a class="card-link" href="#" target="_blank" rel="noopener">View project →</a>
@@ -158,18 +185,16 @@
     <section class="section" id="spotlight">
       <div class="container">
         <h2 class="section-title">Project Spotlight</h2>
-        <p class="section-sub">A closer look at the Offline Café POS.</p>
+        <p class="section-sub">Figma Project</p>
 
         <div class="card-grid spotlight-grid">
           <figure class="card photo spotlight-img">
-            <img src="assets/spotlight-1.jpg" alt="Café POS: order screen" />
+            <img src="images/Screenshot (1386) (6).png" alt="Café POS: order screen" />
           </figure>
           <figure class="card photo spotlight-img">
-            <img src="assets/spotlight-2.jpg" alt="Café POS: menu management" />
+            <img src="images/kokik.png" alt="Café POS: menu management" />
           </figure>
-          <figure class="card photo spotlight-img">
-            <img src="assets/spotlight-3.jpg" alt="Café POS: daily sales report" />
-          </figure>
+          
         </div>
 
         <div class="story-card">
@@ -190,13 +215,52 @@
         <p class="section-sub">Need a website or tool for your business? Let's talk.</p>
 
         <div class="card contact-card">
-          <p><strong>Name:</strong> Joshua Melgar</p>
-          <p><strong>Course:</strong> BSIT, 2nd Year</p>
-          <p><strong>Location:</strong> Roxas City, Capiz, Philippines</p>
-          <p><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
-          <p><strong>Phone:</strong> +63 900 000 0000</p>
-          <p><strong>Facebook:</strong> <a href="#" target="_blank" rel="noopener">facebook.com/your-profile</a></p>
-          <p><strong>GitHub:</strong> <a href="#" target="_blank" rel="noopener">github.com/your-username</a></p>
+
+          <p>
+            <i class="fa-solid fa-user" aria-hidden="true"></i>
+            <strong>Name:</strong> Joshua Melgar
+          </p>
+
+          <p>
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <strong>Course:</strong> BSIT, 2nd Year
+          </p>
+
+          <p>
+            <i class="https://maps.app.goo.gl/DH3TEvu5fEtxbcnFA" aria-hidden="true"></i>
+            <strong>Location:</strong> Poblacion Dumalag, Capiz, Philippines
+          </p>
+
+          <p>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <strong>Email:</strong>
+            <a href="joshuamelgar@filamer.edu.ph">
+              joshuamelgar@filamer.edu.ph
+            </a>
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <strong>Phone:</strong> +63 900 000 0000
+          </p>
+
+        <p>
+  <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+  <strong>Facebook:</strong>
+  <a href="https://www.facebook.com/joshua.melgar.7311"
+     target="_blank" rel="noopener">
+    Joshua Melgar
+  </a>
+</p>
+
+          <p>
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/joshuamelgar07-ai" target="_blank" rel="noopener">
+             joshuamelgar07-ai
+            </a>
+          </p>
+
         </div>
       </div>
     </section>
@@ -204,7 +268,7 @@
 
   <footer class="site-footer">
     <p>© <span id="year">2026</span> Joshua Melgar. All rights reserved.</p>
-    <p>Designed and built with care in Roxas City, Capiz.</p>
+    <p>Designed and built with care in Dumalag, Capiz.</p>
   </footer>
 
   <script src="script.js"></script>
